@@ -2,4 +2,4 @@
 
 ## Business
 
-* [Konkurencia](/wiki/konkurencia)
+* [Konkurencia](Konkurencia)
